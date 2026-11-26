@@ -54,6 +54,15 @@ hoofdcategorieen:
     - naam: Manchego met compote
       prijs: 9,50
       vegetarisch: true
+  - naam: HOOFDGERECHTEN
+    items:
+    - naam: Patatje Stoofvlees
+      prijs: 17,50
+      vegetarisch: false
+    - naam: Felipe's Burger
+      omschrijving: 180gr, tomaat, sla, special sauce, cheddar
+      prijs: 17,50
+      vegetarisch: false
   - naam: PIZZA'S
     omschrijving: 17:00 - 21:30
     items:
