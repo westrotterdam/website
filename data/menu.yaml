@@ -41,6 +41,9 @@ hoofdcategorieen:
       omschrijving: 180gr, tomaat, sla, special sauce, cheddar + patat 3,50 + bacon 1,00
       prijs: 17,50
       vegetarisch: false
+    - naam: Mosselen
+      omschrijving: Met brood + patat 3,50 + bisque 3,00
+      prijs: 12,50
   - naam: PASTA'S
     items:
     - naam: Pesto
@@ -183,6 +186,9 @@ hoofdcategorieen:
       prijs: 6,50
     - naam: Affogato
       prijs: 6,50
+    - naam: Stoofpeer 
+      omschrijving: met vanille-ijs 
+      prijs: 7,50
 - naam: Drinken
   subcategorieen:
   - naam: KOUDE DRANKEN
