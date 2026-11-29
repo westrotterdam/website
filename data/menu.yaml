@@ -11,6 +11,7 @@ hoofdcategorieen:
       vegetarisch: true
     - naam: Friet met basiliciummayonaise
       prijs: 5,50
+      vegetarisch: true
     - naam: Arancini tomaat
       prijs: 8,50
       vegetarisch: true
@@ -44,59 +45,68 @@ hoofdcategorieen:
     omschrijving: 17:00 - 21:30
     items:
     - naam: Pesto
+      omschrijving: Parmezaan - pijnboombitten - tomaat
       prijs: 15,50
       vegetarisch: true
-    - naam: Caponata
-      prijs: 16,50
-      vegetarisch: true
     - naam: Polpette
+      omschrijving: Rode saus - parmezaan - peterselie
       prijs: 17,50
-    - naam: Gamba, bisque, pistache
+    - naam: Gamba
+      omschrijving: Bisque - pistache - citroen
       prijs: 19,50
   - naam: PIZZA'S
     omschrijving: 17:00 - 21:30
     items:
     - naam: Margherita
-      omschrijving: Tomatensaus, fior di latte mozzarella, basilicum
-      prijs: 12,00
+      omschrijving: Tomatensaus - fior di latte - basilicum
+      prijs: 12,50
       vegetarisch: true
     - naam: Verdura
-      omschrijving: Tomatensaus, courgette, geroosterde paprika, cherrytomaat
-      prijs: 15,50
+      omschrijving: Tomatensaus - courgette - geroosterde paprika - cherrytomaat
+      prijs: 15,00
       vegan: true
     - naam: Tonno
-      omschrijving: Tomatensaus, fior di latte mozzarella, tonijn, rode ui, zwarte olijf
+      omschrijving: Tomatensaus - fior di latte - tonijn - rode ui - zwarte olijf
       prijs: 15,50
+    - naam: Napolitana
+      omschrijving: Tomatensaus - mozzarella - kappertjes - ansjovis - pesto
+      prijs: 16,00
+    - naam: Drie kazen
+      omschrijving: Tomatensaus - fior di latte - gorgonzola - parmezaan
+      prijs: 16,00
     - naam: Pollo
-      omschrijving: Tomatensaus, fior di latte mozzarella, kip, pesto, half gedroogde tomaatjes
+      omschrijving: Tomatensaus - fior di latte - kip - pesto - half gedroogde tomaatjes
       prijs: 16,50
     - naam: Carne
-      omschrijving: Tomatensaus, fior di latte mozzarella, chorizo, pancetta, ei, salie
+      omschrijving: Tomatensaus - fior di latte - chorizo - pancetta - ei - salie
       prijs: 17,50
-    - naam: Gamba
-      omschrijving: Tomatensaus, fior di latte mozzarella, gamba, peterselie, knoflook, rode peper
+    - naam: Gamberi
+      omschrijving: Tomatensaus - fior di latte mozzarella - gamba - peterselie - knoflook - rode peper
       prijs: 17,50
     - naam: Burrata
-      omschrijving: Burrata, cherrytomaat, basilicum
-      prijs: 17,50
+      omschrijving: Tomatensaus - fior de latte - burrata - cherrytomaat - basilicum
+      prijs: 18,00
       vegetarisch: true
   - naam: SALADES
     items:
-    - naam: Venkel, sinaasappel, mesclun
-      omschrijving: Met walnoot, gorgonzola en citrusdressing
+    - naam: Venkel
+      omschrijving: Sinaasappel - gorgonzola - walnoot -  citrusdressing
       prijs: 11,50/15,50
       vegetarisch: true
-    - naam: Kip, cherrytomaat, mesclun
-      omschrijving: Met ansjovis en parmezaan
-      prijs: 16,50/19,50
+    - naam: Caprese
+      omschrijving: Tomaat - mozzarella - basilicum
+      prijs: 13,50/17,50
       vegetarisch: true
+    - naam: Kip 
+      omschrijving: Cherrytomaat - parmezaan - ansjovis - mesclun
+      prijs: 16,50/19,50
   - naam: KINDEREN
     items:
     - naam: Pasta met rode saus
       prijs: 8,50
       vegetarisch: true
     - naam: Pasta met gehaktballetjes
-      prijs: 10,00
+      prijs: 9,50
       vegetarisch: false
     - naam: Kinderpizza margherita
       prijs: 7,50
@@ -114,16 +124,13 @@ hoofdcategorieen:
     - naam: Broodje mortadella
       prijs: 14,50
     - naam: Broodje zalm
-      prijs: 13,50
+      prijs: 12,50
     - naam: Broodje caponata
       prijs: 10,00
       vegetarisch: true
-    - naam: Broodje gegrilde groenten
-      prijs: 10,00
-      vegetarisch: true
-    - naam: Tomatensoep met focaccia
-      prijs: 7,50
-      vegetarisch: true
+    - naam: Wisselende soep met brood
+      prijs: dagprijs
+      vegetarisch: false
   - naam: BORREL
     items:
     - naam: Bella Cerignola olijven
@@ -143,7 +150,7 @@ hoofdcategorieen:
     - naam: Caponata - brood
       prijs: 9,00
       vegetarisch: true
-    - naam: Calamari met saliemayonaise
+    - naam: Calamari met citrusmayonaise
       prijs: 9,50
     - naam: Eendenrilette - brood
       prijs: 10,50
@@ -154,20 +161,29 @@ hoofdcategorieen:
     - naam: Manchego met compote
       prijs: 9,50
       vegetarisch: true
+    - naam: Bitterballen (6st)
+      prijs: 8,00
+    - naam: Borrelmix (12st)
+      prijs: 14,50
+    - naam: Vega Borrelmix (12st)
+      prijs: 14,50
+      vegetarisch: true 
+    - naam: West Borrelplank 
+      omschrijving: manchego - charcuterie - olijven
   - naam: ZOET
     items:
-    - naam: Vanille-ijs
+    - naam: Ijs (vanille - aardbei - citroen)
       prijs: 4,50
-      vegan: false
-    - naam: Citroen/aardbei sorbet
-      prijs: 4,50
-      vegan: true
     - naam: Tiramisu
-      prijs: 7,50
-      vegetarisch: true
+      prijs: 5,50
     - naam: Scroppino
       prijs: 8,50
-      vegetarisch: true
+    - naam: Cheesecake
+      prijs: 6,50
+    - naam: Brownie
+      prijs: 6,50
+    - naam: Affogato
+      prijs: 6,50
 - naam: Drinken
   subcategorieen:
   - naam: KOUDE DRANKEN
